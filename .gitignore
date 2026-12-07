@@ -7,4 +7,4 @@ playwright-report/
 lighthouse.json
 /*.pdf
 .DS_Store
-docs/
+docs/superpowers/
